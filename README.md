@@ -7,14 +7,14 @@
 <!-- ── WAVING HEADER ───────────────────────────────────────────── -->
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Yashas%20Yadav%20R&fontSize=52&fontColor=00f5d4&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20AI%20%E2%80%A2%20Full-Stack&descAlignY=60&descSize=15&descColor=a0e9e0&animation=fadeIn" />
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Yashas%20Yadav%20R&fontSize=52&fontColor=00f5d4&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%E2%80%A2%20AI%20%E2%80%A2%20Full-Stack&descAlignY=60&descSize=15&descColor=a0e9e0&animation=fadeIn" />
   <img alt="Waving header banner for Yashas Yadav R"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:dfe9f3,50:c2dce8,100:a8cdd8&height=220&section=header&text=Yashas%20Yadav%20R&fontSize=52&fontColor=1a6b7a&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20AI%20%E2%80%A2%20Full-Stack&descAlignY=60&descSize=15&descColor=2c5364&animation=fadeIn" />
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:dfe9f3,50:c2dce8,100:a8cdd8&height=220&section=header&text=Yashas%20Yadav%20R&fontSize=52&fontColor=1a6b7a&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%E2%80%A2%20AI%20%E2%80%A2%20Full-Stack&descAlignY=60&descSize=15&descColor=2c5364&animation=fadeIn" />
 </picture>
 
 <!-- ── TYPING ANIMATION ────────────────────────────────────────── -->
 <img alt="Typing animation cycling through Yashas Yadav projects and interests"
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=680&lines=Detecting+fake+profiles+with+AI+%F0%9F%94%8D;Building+CipherForge+%E2%80%94+secure+data+wiping+%F0%9F%94%90;Reconciling+enterprise+trades+automatically+%F0%9F%93%8A;Solving+Java+DSA+%7C+100%2B+LeetCode+problems+%F0%9F%A7%A0;State-Level+Hackathon+Finalist+%F0%9F%8F%85;%22Build+things.+Solve+problems.+Keep+learning.%22" />
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=680&lines=Detecting+fake+profiles+with+AI+%F0%9F%94%8D;Building+data+management+projects+%F0%9F%92%BB;Reconciling+enterprise+trades+automatically+%F0%9F%93%8A;Solving+Java+DSA+%7C+100%2B+LeetCode+problems+%F0%9F%A7%A0;State-Level+Hackathon+Finalist+%F0%9F%8F%85;%22Build+things.+Solve+problems.+Keep+learning.%22" />
 
 <br/>
 
@@ -47,7 +47,7 @@
 ## 💻 `whoami`
 
 ```bash
-yashas@cyber-lab:~$ cat identity.json
+yashas@full-stack-dev:~$ cat identity.json
 ```
 
 ```json
@@ -56,10 +56,10 @@ yashas@cyber-lab:~$ cat identity.json
   "role"               : "Computer Science Engineering Student",
   "institution"        : "K.S. Rangasamy College of Technology (2024 - 2028)",
   "cgpa"               : "8.6 / 10.0",
-  "interests"          : ["Cybersecurity", "AI / ML", "Full-Stack Dev", "DSA", "Secure Data Systems"],
-  "currently_learning" : ["Java DSA", "App Security", "Privacy Tech", "React", "Spring Boot", "FastAPI", "Flutter"],
+  "interests"          : ["AI / ML", "Full-Stack Development", "DSA", "Data Systems"],
+  "currently_learning" : ["Java DSA", "React", "Spring Boot", "FastAPI", "Flutter"],
   "achievement"        : "State-Level Finalist — Nimirundhu Nil Hackathon, Tamil Nadu 2026",
-  "open_to"            : "Collaborations on cybersecurity + AI projects",
+  "open_to"            : "Collaborations on full-stack and AI projects",
   "motto"              : "Build things. Solve problems. Keep learning."
 }
 ```
@@ -80,7 +80,6 @@ yashas@cyber-lab:~$ cat identity.json
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,angular&theme=dark" alt="HTML CSS React Angular" /> |
 | **Backend & DB** | <img src="https://skillicons.dev/icons?i=spring,fastapi,mysql,postgres&theme=dark" alt="Spring Boot FastAPI MySQL PostgreSQL" /> |
 | **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" /> `XGBoost` `ArcFace` `SentenceTransformer` `OpenCLIP` `spaCy` `Presidio` `YOLOv8` `Tesseract OCR` |
-| **Security** | `Cryptography` `JWT` `ADB` `Secure Data Sanitization` `Digital Audit Verification` |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Git GitHub VS Code Docker" /> `ReportLab` `Segno` |
 
 </div>
@@ -94,7 +93,7 @@ yashas@cyber-lab:~$ cat identity.json
 <tr>
 <td width="33%" valign="top">
 
-**🛡️ Cyber Sentinels**
+**🤖 Cyber Sentinels**
 *AI Fake Profile Detection*
 
 Detects fake & impersonation Instagram profiles using multimodal analysis and risk scoring.
@@ -113,11 +112,11 @@ Detects fake & impersonation Instagram profiles using multimodal analysis and ri
 <td width="33%" valign="top">
 
 **🔐 CipherForge**
-*Unified Data Sanitization Suite*
+*Cross-Platform Data Management Suite*
 
-Cross-platform secure wiping with tamper-proof QR-verified audit trails.
+Cross-platform data wiping with verifiable audit trails.
 
-- 🧨 Gutmann / DoD / NIST wiping standards
+- 🧹 Multiple wiping profiles and verification options
 - 🤖 AI PII detection via OCR + NLP + YOLOv8
 - 📱 Android device reset via ADB
 - 🧾 QR-verified tamper-proof audit certificates
@@ -138,7 +137,7 @@ Auto-matches invoices, payments, shipments & bank statements with exception dete
 - ⚖️ Rule-based matching engine
 - 🚨 Exception detection & alerts
 - 👥 Role-based dashboards
-- 🔑 JWT-secured access
+- 🔑 JWT-based authentication
 
 <sub>`Spring Boot` `Angular` `PostgreSQL` `JWT`</sub>
 
@@ -274,7 +273,6 @@ Auto-matches invoices, payments, shipments & bank statements with exception dete
 | Area | Focus | Status |
 |:--|:--|:--:|
 | 🧩 DSA | Java problem-solving, patterns, competitive prep | 🔄 In Progress |
-| 🔒 Security | Application security, privacy-enhancing technologies | 🔄 In Progress |
 | 🤖 AI / CV / NLP | ML theory, computer vision, language models | 🔄 In Progress |
 | ⚛️ Frontend | React advanced patterns, hooks, performance | 🔄 In Progress |
 | ☕ Backend | Spring Boot microservices, FastAPI async | 🔄 In Progress |
@@ -284,7 +282,6 @@ Auto-matches invoices, payments, shipments & bank statements with exception dete
 
 ```text
 ☕ Java + DSA              ████████████░░░░░░░░  60%   (self-assessed)
-🔐 Application Security   ██████████░░░░░░░░░░  50%   (self-assessed)
 🤖 ML / CV / NLP          ████████████░░░░░░░░  60%   (self-assessed)
 ⚛️ React + Spring Boot    ██████████████░░░░░░  70%   (self-assessed)
 📱 Flutter                ████░░░░░░░░░░░░░░░░  20%   (self-assessed)
@@ -297,11 +294,11 @@ Auto-matches invoices, payments, shipments & bank statements with exception dete
 <!-- ── CURRENTLY WORKING ON ─────────────────────────────────────── -->
 ## 🔭 Currently Working On
 
-- 🛡️ Hardening **Cyber Sentinels** — extending detection to more social platforms
-- 🔐 Iterating **CipherForge** post-hackathon based on feedback
+- 🧠 Improving **Cyber Sentinels** — extending profile detection to more social platforms
+- 💻 Iterating **CipherForge** post-hackathon based on feedback
 - 📊 Scaling the **Trade Reconciliation Platform** with async processing
-- 📖 Grinding Java DSA & building an application-security knowledge base
-- 🤝 Open to collaborating on **cybersecurity + AI** projects — reach out!
+- 📖 Grinding Java DSA and building full-stack development skills
+- 🤝 Open to collaborating on **full-stack and AI** projects — reach out!
 
 ---
 
